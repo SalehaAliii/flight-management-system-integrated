@@ -1,0 +1,11 @@
+Airport1,Airport2,Distance
+Lahore,Islamabad,270
+Lahore,Multan,340
+Lahore,Karachi,1030
+Lahore,Faisalabad,130
+Islamabad,Peshawar,155
+Islamabad,Karachi,1130
+Islamabad,Quetta,900
+Multan,Karachi,880
+Karachi,Quetta,690
+Faisalabad,Islamabad,300

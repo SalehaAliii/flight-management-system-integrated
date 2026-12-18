@@ -1,0 +1,13 @@
+Flight_ID,Source,Destination,Airline,Departure_Time,Arrival_Time,Duration,Ticket_Price,Status,Delay,Score
+201,Lahore,Karachi,PIA,06:30,08:30,02:00,18000,Scheduled,0,100
+202,Karachi,Lahore,AirBlue,09:15,11:15,02:00,17500,Delayed,25,225
+203,Islamabad,Karachi,SereneAir,11:00,13:10,02:10,19500,Emergency,0,300
+204,Lahore,Islamabad,PIA,13:45,14:45,01:00,9000,Scheduled,0,100
+205,Multan,Lahore,AirBlue,15:30,16:30,01:00,8500,Delayed,40,240
+206,Karachi,Quetta,PIA,17:00,18:30,01:30,14000,Scheduled,0,100
+207,Islamabad,Peshawar,SereneAir,19:20,20:00,00:40,6500,Delayed,15,215
+208,Lahore,Multan,PIA,21:00,22:00,01:00,8000,Scheduled,0,100
+209,Karachi,Islamabad,PIA,05:45,07:55,02:10,19000,Landed,0,0
+210,Lahore,Karachi,AirBlue,23:10,01:10,02:00,16000,Cancelled,0,0
+211,Quetta,Karachi,SereneAir,07:30,09:00,01:30,13500,Departed,0,0
+212,Lahore,Faisalabad,PIA,08:00,08:40,00:40,5000,Scheduled,0,100
